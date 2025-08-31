@@ -1,0 +1,15 @@
+{
+  "name": "kaamkaro",
+  "version": "1.0.0",
+  "description": "Personal CLI based task manager which sync by using git",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "mohammedanasdanish41@gmail.com",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^14.0.0"
+  },
+  "type": "module"
+}
