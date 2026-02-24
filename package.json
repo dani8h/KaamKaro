@@ -1,7 +1,7 @@
 {
   "name": "kaamkaro",
   "version": "1.0.0",
-  "description": "Personal CLI based task manager which sync by using git",
+  "description": "Personal CLI based task manager which stores tasks in a sqlite database",
   "main": "index.js",
   "scripts": {
     "test": "test"
